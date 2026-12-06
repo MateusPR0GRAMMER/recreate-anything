@@ -1,3 +1,5 @@
+# MELHOR FUNCIONAMENTO EM CHATGPT
+
 # Recreate Anything (RA) — Portable AI Kit 0.1.0
 
 Pacote portátil de engenharia visual para reconstrução autorizada de interfaces. Projetado para ser enviado como ZIP a uma IA capaz de ler arquivos, junto de uma referência e de uma tarefa.
