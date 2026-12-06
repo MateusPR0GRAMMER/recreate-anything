@@ -3,7 +3,16 @@
   "project_name": null,
   "phase": "INIT",
   "reference": null,
-  "capabilities": {"read_files": "unknown", "browser": "unknown", "capture": "unknown", "vision": "unknown", "execute_code": "unknown", "create_files": "unknown"},
+  "capabilities": {
+    "read_files": "unknown",
+    "browser": "unknown",
+    "capture": "unknown",
+    "vision": "unknown",
+    "execute_code": "unknown",
+    "create_files": "unknown",
+    "web_search": "unknown",
+    "image_search": "unknown"
+  },
   "scope_decisions": [],
   "asset_inventory": [],
   "captures": [],
@@ -11,5 +20,13 @@
   "iterations": [],
   "tests": [],
   "limitations": [],
-  "outputs": []
+  "outputs": [],
+  "visual_research": {
+    "status": "NOT_RUN",
+    "trigger": null,
+    "queries": [],
+    "sources": [],
+    "coverage_gaps": [],
+    "confidence": null
+  }
 }

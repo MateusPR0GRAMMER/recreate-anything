@@ -6,6 +6,7 @@ A IA deve identificar ferramentas do próprio ambiente e usar somente aquelas re
 |---|---|---|
 | Leitura de ZIP | Dependente do cliente | Extração segura ou anexar Markdown individualmente |
 | RA Capture | Protocolo, sem capturador próprio | Navegador nativo autorizado ou screenshots do usuário |
+| RA Visual Research | Protocolo, sem buscador próprio | Pesquisa pública de imagens, web e vídeos com ferramentas nativas permitidas; se indisponíveis ou insuficientes, screenshots do usuário |
 | RA Vision | Protocolo, sem modelo incluído | Visão do modelo, análise de imagem permitida |
 | RA Inspector | Protocolo | Inspeção pública por navegador; medidas de imagem rotuladas |
 | RA Builder | Protocolo | Geração original de HTML/CSS/JS pela IA |

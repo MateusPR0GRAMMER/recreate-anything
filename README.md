@@ -7,6 +7,9 @@ Pacote portátil de engenharia visual para reconstrução autorizada de interfac
 ## Uso com IA
 Anexe o ZIP e uma referência autorizada (ou forneça uma URL permitida). Envie a mensagem: `Use o Recreate Anything para recriar a referência anexada.` Se necessário, indique o escopo e confirme as permissões de reprodução. Não é preciso instalar este pacote no seu computador quando a IA dispõe das ferramentas adequadas. O funcionamento depende da capacidade do cliente de ler ZIPs e de gerar arquivos; não há inicialização automática garantida nem acesso adicional a ferramentas.
 
+## RA Visual Research — alternativa à captura direta
+Se a IA não conseguir abrir o site ou capturar toda a referência, deve realizar uma pesquisa visual aprofundada com as ferramentas de pesquisa disponíveis e permitidas antes de solicitar prints. O [protocolo](protocol/VISUAL_RESEARCH.md) define fontes, verificações, classificação das evidências e limites legais. Não é um motor de busca executável nem um meio de contornar restrições de acesso.
+
 ## Ferramenta real incluída: RA Diff
 Python 3.10+ e Pillow. Sem rede ou chaves de API durante a execução. Em ambiente adequado, após revisar o código e autorizar a instalação caso necessário:
 

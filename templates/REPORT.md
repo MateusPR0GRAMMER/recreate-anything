@@ -9,6 +9,9 @@ Ferramenta / disponível ou indisponível / evidência / limitação.
 ## Capturas e especificação visual
 Viewport, dimensão real da imagem, DPR, estado, fonte, navegador, condições. Separe medidas e estimativas; inventário de recursos (origem, permissão conhecida, decisão).
 
+## Pesquisa visual alternativa (quando acionada)
+Motivo da falha de acesso/captura, consultas executadas, fontes consultadas, URLs, datas/versões, dimensões verificadas, seção coberta, qualidade/confiança, permissão conhecida, referências descartadas e lacunas. Distinga captura própria, imagem externa atual ou histórica e estimativa. Informe se pesquisa foi insuficiente ou não executada e por quê.
+
 ## Comparação real
 | Viewport | Dimensões do par | Métrica e configuração | Resultado | Evidência |
 |---|---|---|---|---|

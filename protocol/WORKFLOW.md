@@ -7,6 +7,7 @@ Use `templates/session.json` para registrar o estado, quando houver acesso a arq
 | INIT | ZIP, referência, pedido | escopo e matriz de capacidades | referência suficiente ou solicitação objetiva |
 | SCOPE | referência e permissões | decisões de segurança, substituições | escopo permitido |
 | CAPTURE | navegador ou arquivos | capturas com viewport, estado e origem | evidência disponível ou limitação registrada |
+| VISUAL_RESEARCH (condicional) | URL inacessível ou captura insuficiente | referências públicas verificadas, fontes e lacunas | evidência suficiente ou solicitação de prints faltantes |
 | ANALYZE | capturas/DOM público/vídeo | medidas, estimativas rotuladas, inventário | composição compreendida |
 | BUILD | especificação autorizada | código original completo | revisão estática inicial |
 | RENDER | artefato revisado | capturas equivalentes | navegador disponível ou NOT_RUN |
@@ -16,6 +17,8 @@ Use `templates/session.json` para registrar o estado, quando houver acesso a arq
 | EXPORT | resultados permitidos | projeto, relatório, arquivos, instruções | não publicar sem autorização |
 
 ## Ciclo de refinamento
+Se CAPTURE falhar ou cobrir apenas parte da referência, aplique `protocol/VISUAL_RESEARCH.md` antes de ANALYZE e antes de solicitar novas capturas, quando pesquisa for disponível e permitida. Distinga capturas próprias, referências externas, evidências históricas e estimativas. Compare apenas pares compatíveis; não atribua ao site atual métricas obtidas de imagens antigas ou de terceiros.
+
 1. Ordene diferenças por impacto visual, funcional, acessibilidade e segurança.
 2. Faça alterações focadas, preservando versão anterior. Não altere material substituído para aumentar artificialmente a métrica.
 3. Reexecute a captura e compare nas mesmas condições, inclusive outras viewports afetadas.

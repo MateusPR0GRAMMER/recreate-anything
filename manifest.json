@@ -7,9 +7,61 @@
   "master_prompt": "core/MASTER_PROMPT.md",
   "network_required_by_kit": false,
   "automatic_execution": false,
-  "default_viewports": [[1920,1080],[1366,768],[768,1024],[390,844]],
-  "implemented_tools": [{"id":"ra.diff","file":"tools/ra_diff.py","runtime":"Python 3.10+ and Pillow","tests":"tests/test_ra_diff.py"}],
-  "protocol_only": ["capture","vision","inspector","builder","refine","motion","security","testing_project","performance","assets","export"],
-  "not_implemented": ["mcp_server","autonomous_agent","browser_capture_engine","hosted_ui","model_provider_integration"],
-  "limits": {"diff_max_pixels_per_image":16000000,"default_refinement_rounds_suggested":3}
+  "default_viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "implemented_tools": [
+    {
+      "id": "ra.diff",
+      "file": "tools/ra_diff.py",
+      "runtime": "Python 3.10+ and Pillow",
+      "tests": "tests/test_ra_diff.py"
+    }
+  ],
+  "protocol_only": [
+    "capture",
+    "vision",
+    "inspector",
+    "builder",
+    "refine",
+    "motion",
+    "security",
+    "testing_project",
+    "performance",
+    "assets",
+    "export",
+    "visual_research"
+  ],
+  "not_implemented": [
+    "mcp_server",
+    "autonomous_agent",
+    "browser_capture_engine",
+    "hosted_ui",
+    "model_provider_integration"
+  ],
+  "limits": {
+    "diff_max_pixels_per_image": 16000000,
+    "default_refinement_rounds_suggested": 3
+  },
+  "visual_research": {
+    "file": "protocol/VISUAL_RESEARCH.md",
+    "trigger": "direct_site_access_failed_or_capture_insufficient",
+    "requires_available_authorized_search_tools": true,
+    "standalone_engine": false
+  }
 }
