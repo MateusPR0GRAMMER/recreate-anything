@@ -15,3 +15,6 @@ Leia `START_HERE.md`, `core/MASTER_PROMPT.md` e os protocolos antes de usar RA. 
 
 ## Desenvolvimento do próprio RA
 Mantenha a documentação, manifesto, testes e comportamento coerentes. Adicione testes a mudanças de ferramentas. Não inclua segredos nem materiais protegidos não autorizados. Não modifique o repositório remoto nem publique arquivos sem pedido do usuário.
+
+## Ferramentas avançadas 0.2.0
+Leia `protocol/TOOL_ROUTING.md` e `integrations/README.md`. Use RA Doctor quando possível; não tente instalar dependências ou desabilitar proteções automaticamente. Preserve o RA Diff original e a licença ISC do Pixelmatch. Não confunda adaptadores opcionais com ferramentas instaladas, relatório importado com auditoria executada, ou presença de um binário com teste aprovado.

@@ -1,6 +1,6 @@
 {
   "name": "Recreate Anything",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "format": "portable-ai-kit",
   "entrypoint": "START_HERE.md",
   "agent_instructions": "AGENTS.md",
@@ -31,21 +31,71 @@
       "file": "tools/ra_diff.py",
       "runtime": "Python 3.10+ and Pillow",
       "tests": "tests/test_ra_diff.py"
+    },
+    {
+      "id": "ra.doctor",
+      "file": "tools/ra_advanced.py",
+      "command": "doctor",
+      "runtime": "Python 3.10+",
+      "scope": "dependency presence/import only"
+    },
+    {
+      "id": "ra.diff.advanced",
+      "file": "tools/ra_advanced.py",
+      "command": "diff",
+      "runtime": "Pillow; SSIM optional NumPy + scikit-image",
+      "scope": "RGB + bundled Pixelmatch + optional SSIM"
+    },
+    {
+      "id": "ra.vision",
+      "file": "tools/ra_advanced.py",
+      "command": "vision",
+      "runtime": "Pillow; OpenCV/NumPy optional",
+      "scope": "palette, edges, candidate contours"
+    },
+    {
+      "id": "ra.browser",
+      "file": "tools/ra_browser.py",
+      "runtime": "Playwright and Chromium",
+      "scope": "local self-contained reviewed HTML; four viewports; CSS and geometry"
+    },
+    {
+      "id": "ra.motion",
+      "file": "tools/ra_advanced.py",
+      "command": "motion",
+      "runtime": "FFmpeg installed",
+      "scope": "local video frame extraction"
+    },
+    {
+      "id": "ra.accessibility",
+      "file": "tools/ra_browser.py",
+      "option": "--axe",
+      "runtime": "Playwright, Chromium, reviewed compiled axe-core",
+      "scope": "conditional adapter; not runtime-tested"
+    },
+    {
+      "id": "ra.performance.import",
+      "file": "tools/ra_advanced.py",
+      "command": "lighthouse-report",
+      "runtime": "Python 3.10+",
+      "scope": "existing Lighthouse JSON import only"
     }
   ],
   "protocol_only": [
     "capture",
-    "vision",
-    "inspector",
     "builder",
     "refine",
-    "motion",
     "security",
     "testing_project",
     "performance",
     "assets",
     "export",
-    "visual_research"
+    "visual_research",
+    "external_url_capture",
+    "semantic_vision",
+    "advanced_motion_analysis",
+    "interactive_browser_tests",
+    "lighthouse_audit"
   ],
   "not_implemented": [
     "mcp_server",
@@ -56,12 +106,24 @@
   ],
   "limits": {
     "diff_max_pixels_per_image": 16000000,
-    "default_refinement_rounds_suggested": 3
+    "default_refinement_rounds_suggested": 3,
+    "advanced_diff_max_pixels_per_image": 4000000
   },
   "visual_research": {
     "file": "protocol/VISUAL_RESEARCH.md",
     "trigger": "direct_site_access_failed_or_capture_insufficient",
     "requires_available_authorized_search_tools": true,
     "standalone_engine": false
-  }
+  },
+  "tool_routing": "protocol/TOOL_ROUTING.md",
+  "integrations": "integrations/README.md",
+  "vendored": [
+    {
+      "name": "pixelmatch",
+      "version": "0.4.0",
+      "path": "vendor/pixelmatch",
+      "license": "ISC",
+      "license_file": "vendor/PIXELMATCH-LICENSE.txt"
+    }
+  ]
 }

@@ -30,3 +30,6 @@ Desktop 1920×1080; notebook 1366×768; tablet 768×1024; mobile 390×844. Uma s
 
 ## Registro de testes
 Use PASS, FAIL, NOT_RUN, NOT_APPLICABLE. Para cada teste, informe procedimento e evidência; uma inspeção estática não é teste de navegador. Não informe percentual não medido. Se não puder gerar artefato, entregue o que for possível e descreva as limitações.
+
+## Roteamento avançado 0.2.0
+Aplique `protocol/TOOL_ROUTING.md` em INIT e nas fases subsequentes. Registre diagnóstico, modalidade e capacidades realmente executadas. Em RENDER use RA Browser para HTML local autocontido quando compatível; em DIFF, preserve RGB e acrescente métricas distintas; em VALIDATE, Axe opcional e relatórios Lighthouse importados não substituem testes reais. O ciclo de refinamento e a prioridade da segurança permanecem inalterados.

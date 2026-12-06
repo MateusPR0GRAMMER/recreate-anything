@@ -21,3 +21,6 @@ A IA deve identificar ferramentas do próprio ambiente e usar somente aquelas re
 | RA MCP | Não implementado | Não necessário para usar este ZIP |
 
 Nenhuma chave de API, login externo ou servidor é exigido pelo protocolo. O script de diff depende de Python e Pillow. Não instale dependências sem autorização apropriada. A ferramenta não modifica as imagens de entrada. Se faltar capacidade, registre NOT_RUN ou limitação; não imite resultados.
+
+## Atualização 0.2.0
+A tabela anterior registra as alternativas básicas e o alcance original dos protocolos; consulte `manifest.json` e `protocol/TOOL_ROUTING.md` para os adaptadores executáveis atuais. RA Doctor verifica importações/presença, RA Diff avançado usa Pixelmatch e SSIM, RA Vision usa Pillow/OpenCV, RA Browser renderiza e inspeciona HTML local com Axe opcional, RA Motion extrai frames com FFmpeg, RA Performance importa relatórios Lighthouse. Nenhum desses adaptadores instala dependências. A captura de URL continua pelo navegador nativo ou RA Visual Research. Não se trata de sete motores autossuficientes.

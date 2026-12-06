@@ -1,5 +1,5 @@
 {
-  "ra_version": "0.1.0",
+  "ra_version": "0.2.0",
   "project_name": null,
   "phase": "INIT",
   "reference": null,
@@ -28,5 +28,10 @@
     "sources": [],
     "coverage_gaps": [],
     "confidence": null
+  },
+  "tool_routing": {
+    "mode": null,
+    "doctor": null,
+    "executions": []
   }
 }

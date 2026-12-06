@@ -1,0 +1,6 @@
+# Optional only; never install automatically.
+# Pillow is defined in requirements.txt.
+playwright>=1.57,<2
+numpy>=1.26,<3
+opencv-python-headless>=4.10,<5
+scikit-image>=0.24,<1
