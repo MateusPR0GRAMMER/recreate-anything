@@ -1,0 +1,29 @@
+# Recreate Anything (RA) — Portable AI Kit 0.1.0
+
+Pacote portátil de engenharia visual para reconstrução autorizada de interfaces. Projetado para ser enviado como ZIP a uma IA capaz de ler arquivos, junto de uma referência e de uma tarefa.
+
+**Comece em [START_HERE.md](START_HERE.md).** O núcleo é [core/MASTER_PROMPT.md](core/MASTER_PROMPT.md), baseado no prompt de 16 seções. O protocolo separa análise, construção, validação e entrega e exige evidências reais.
+
+## Uso com IA
+Anexe o ZIP e uma referência autorizada (ou forneça uma URL permitida). Envie a mensagem: `Use o Recreate Anything para recriar a referência anexada.` Se necessário, indique o escopo e confirme as permissões de reprodução. Não é preciso instalar este pacote no seu computador quando a IA dispõe das ferramentas adequadas. O funcionamento depende da capacidade do cliente de ler ZIPs e de gerar arquivos; não há inicialização automática garantida nem acesso adicional a ferramentas.
+
+## Ferramenta real incluída: RA Diff
+Python 3.10+ e Pillow. Sem rede ou chaves de API durante a execução. Em ambiente adequado, após revisar o código e autorizar a instalação caso necessário:
+
+```sh
+python -m pip install -r requirements.txt
+python tools/ra_diff.py referencia.png recriacao.png --output resultados --threshold 8
+python -m unittest discover -s tests -v
+```
+
+O diretório `resultados` deve ser novo. O script exige imagens de tamanho igual; não redimensiona, não alinha e não mascara diferenças automaticamente. Produz `comparison.png`, `overlay.png`, `diff.png`, `report.json`. As imagens são convertidas para RGB sobre fundo branco após correção de orientação EXIF. A diferença é definida por valores RGB de 8 bits; não se trata de uma métrica perceptual ou de uma garantia de fidelidade semântica. Consulte `tools/README.md`.
+
+## O que existe de verdade na versão 0.1.0
+- Protocolo de inicialização, prompt mestre, política de segurança e fluxo de trabalho.
+- Manifesto de capacidades, modelos de projeto, sessão e relatório.
+- Motor RA Diff local com testes automatizados e exemplo fictício reproduzível.
+- Motores de captura, análise DOM, visão, reconstrução, movimento e correção são protocolos para ferramentas disponíveis na IA, não executáveis próprios desta versão.
+
+Não inclui servidor MCP, modelo de IA, backend, credenciais, navegador empacotado, dependências binárias ou integração automática com provedores. Não garante 98% de similaridade. A comparação do exemplo demonstra apenas a ferramenta de diferenças, não uma reconstrução real de website.
+
+O pacote não estabelece uma licença para conteúdo de terceiros. O repositório permanece privado; a escolha de licença do projeto cabe ao proprietário.
