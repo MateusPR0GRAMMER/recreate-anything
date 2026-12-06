@@ -1,0 +1,15 @@
+{
+  "ra_version": "0.1.0",
+  "project_name": null,
+  "phase": "INIT",
+  "reference": null,
+  "capabilities": {"read_files": "unknown", "browser": "unknown", "capture": "unknown", "vision": "unknown", "execute_code": "unknown", "create_files": "unknown"},
+  "scope_decisions": [],
+  "asset_inventory": [],
+  "captures": [],
+  "measurements": [],
+  "iterations": [],
+  "tests": [],
+  "limitations": [],
+  "outputs": []
+}

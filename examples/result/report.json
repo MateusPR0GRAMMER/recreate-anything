@@ -1,0 +1,24 @@
+{
+  "engine": "RA Diff 0.1.0",
+  "dimensions": {
+    "width": 640,
+    "height": 360
+  },
+  "pixels": 230400,
+  "threshold_rgb_max_channel": 8,
+  "exact_matching_pixels": 227448,
+  "different_pixels": 2952,
+  "within_threshold_pixels": 230220,
+  "above_threshold_pixels": 180,
+  "exact_match_percent": 98.71875,
+  "threshold_match_percent": 99.921875,
+  "mean_absolute_error_rgb_0_255": 0.172578125,
+  "method": "8-bit RGB; maximum absolute channel difference per pixel; transparency composited over white; EXIF orientation applied; no alignment, resizing, ICC normalization, masks or SSIM",
+  "limitations": "Pixel similarity is not perceptual, semantic, functional, legal or security validation.",
+  "outputs": [
+    "comparison.png",
+    "overlay.png",
+    "diff.png",
+    "report.json"
+  ]
+}

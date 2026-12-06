@@ -1,0 +1,11 @@
+{
+  "project_name": null,
+  "reference": {"type": null, "location": null},
+  "goal": null,
+  "authorization": {"status": "unknown", "scope": [], "notes": null},
+  "viewports": [[1920,1080],[1366,768],[768,1024],[390,844]],
+  "output": "local_html",
+  "publish": false,
+  "external_requests_in_reconstruction": false,
+  "max_refinement_rounds_suggested": 3
+}
